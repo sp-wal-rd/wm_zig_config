@@ -273,7 +273,7 @@
     },
     {
       "channel": "released",
-      "commit": "2867b041520625033eb1715f7fb8f5522fa6be6a",
+      "commit": "b914b96a7343adf48c3469a7dcf7f19f42128a73",
       "customer_name": "PTM",
       "extra": {
         "lang": "HI",
@@ -283,16 +283,16 @@
       },
       "file": "zigs/released/PTM.json",
       "params": {
-        "customer_app": "V1.1.0",
+        "customer_app": "V1.1.9",
         "customer_name": "PTM",
-        "pcb_batch_id": "PCBA-PEN15SBL1126A",
-        "sdk_version": "WM_SDK_C_260710",
-        "sound_file_version": "V1.0.0_EN",
-        "test_jig_app": "PTM_0_1_2",
-        "test_jig_production_app": "WMZ_PTM_1.0.0"
+        "pcb_batch_id": "PCBA-PEN15SBL1226A",
+        "sdk_version": "WM_SDK_C_261021",
+        "sound_file_version": "V1.1.0_EN",
+        "test_jig_app": "PTM_0_1_3",
+        "test_jig_production_app": "WMZ_PTM_1.0.2"
       },
       "prefix": "PTM",
-      "published_at": "2026-11-29T06:27:40Z",
+      "published_at": "2026-12-01T17:08:46Z",
       "publisher": {
         "eval_sha256": "19549580ca132e0fb1dc79b2b682282f534ca6a4488f327a5210cf52fe087e99",
         "eval_version": 1,
